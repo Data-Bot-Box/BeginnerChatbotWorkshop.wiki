@@ -2,7 +2,7 @@
 
 Here you can find materials for our artificial intelligence driven Chatbot Workshops.  The first set of materials is for our beginner's workshop.
 You will find the following:
-1. Slides from our presentation
+1. Slides from our presentation can be found here: [Slides from Data Bot Box and Bitfusion Beginner's Workshop](http://bit.ly/2quMDcw)
 2. Data to create your own generative dialog chatbot
 3. Code or links to get you started making your own chatbot.
 
